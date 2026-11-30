@@ -1,3 +1,5 @@
+Ye le, `assets/gui_preview.png` link karke updated `README.md` ka text block—bas copy kar aur paste kar de:
+
 # 🎓 BIET Student Support Assistant
 
 An AI-powered voice and text-based college support assistant designed to help students access college-related information through an interactive graphical interface.
@@ -12,49 +14,50 @@ The system aims to make accessing college information faster, easier, and more i
 
 ## ✨ Key Features
 
-- 🎤 **Voice Input:** Ask questions using voice commands.
-- 💬 **Text Input:** Type questions directly into the application.
-- 🤖 **AI-Powered Responses:** Google Gemini AI integration.
-- 🗄️ **MySQL Database:** Stores and retrieves college information.
-- 📚 **Academic Information:** Provides semester-wise examination information.
-- 🔊 **Text-to-Speech:** Converts responses into speech.
-- 🖥️ **Graphical User Interface:** Interactive desktop application.
-- 🔄 **AI Fallback System:** Uses Gemini when information is unavailable in the database.
+* 🎤 **Voice Input:** Ask questions using voice commands.
+* 💬 **Text Input:** Type questions directly into the application.
+* 🤖 **AI-Powered Responses:** Google Gemini AI integration.
+* 🗄️ **MySQL Database:** Stores and retrieves college information.
+* 📚 **Academic Information:** Provides semester-wise examination information.
+* 🔊 **Text-to-Speech:** Converts responses into speech.
+* 🖥️ **Graphical User Interface:** Interactive desktop application.
+* 🔄 **AI Fallback System:** Uses Gemini when information is unavailable in the database.
 
 ## 🏗️ System Architecture
 
-```text
-                 Student
-                    |
-             Voice / Text Input
-                    |
-                    v
-               GUI (gui.py)
-                    |
-                    v
-          Main Logic (assistant.py)
-                    |
-                    v
-           MySQL College Database
-                    |
-             Information Found?
-               /          \
-             Yes           No
-              |             |
-              |             v
-              |         Gemini AI
-              |             |
-              v             v
-               Final Response
-                    |
-                    v
-           GUI Display + Speech
+```
+             Student
+                |
+         Voice / Text Input
+                |
+                v
+           GUI (gui.py)
+                |
+                v
+      Main Logic (assistant.py)
+                |
+                v
+       MySQL College Database
+                |
+         Information Found?
+           /          \
+         Yes           No
+          |             |
+          |             v
+          |         Gemini AI
+          |             |
+          v             v
+           Final Response
+                |
+                v
+       GUI Display + Speech
+
 ```
 
 ## 🛠️ Technologies Used
 
 | Technology | Purpose |
-|---|---|
+| --- | --- |
 | Python | Core Programming Language |
 | Tkinter | Graphical User Interface |
 | MySQL | Database Management |
@@ -67,9 +70,10 @@ The system aims to make accessing college information faster, easier, and more i
 
 ## 📂 Project Structure
 
-```text
 BIET-Student-Support-Assistant/
 │
+├── assets/
+│   └── gui_preview.png
 ├── gui.py
 ├── assistant.py
 ├── gemini_handler.py
@@ -79,41 +83,30 @@ BIET-Student-Support-Assistant/
 ├── .env.example
 ├── .gitignore
 └── README.md
-```
 
 ## ⚙️ Installation & Setup
 
 ### 1. Clone the Repository
 
-```bash
-git clone https://github.com/Lightysam/BIET-Student-Support-Assistant.git
-```
+git clone [https://github.com/Lightysam/BIET-Student-Support-Assistant.git](https://github.com/Lightysam/BIET-Student-Support-Assistant.git)
 
 ### 2. Navigate to the Project Directory
 
-```bash
 cd BIET-Student-Support-Assistant
-```
 
 ### 3. Create a Virtual Environment
 
-```bash
 python -m venv .venv
-```
 
 ### 4. Activate the Virtual Environment
 
 For Windows PowerShell:
 
-```powershell
-.\.venv\Scripts\Activate.ps1
-```
+..venv\Scripts\Activate.ps1
 
 ### 5. Install Dependencies
 
-```bash
 python -m pip install -r requirements.txt
-```
 
 ### 6. Configure Environment Variables
 
@@ -121,14 +114,12 @@ Create a `.env` file in the project root directory using `.env.example` as a ref
 
 Add your own credentials:
 
-```env
 DB_HOST=localhost
 DB_USER=root
 DB_PASSWORD=your_mysql_password
 DB_NAME=college_voice_ai
 
 GEMINI_API_KEY=your_gemini_api_key
-```
 
 **Important:** Replace the placeholder values with your actual MySQL credentials and Gemini API key.
 
@@ -145,9 +136,7 @@ GEMINI_API_KEY=your_gemini_api_key
 
 ### 8. Run the Application
 
-```bash
 python gui.py
-```
 
 ## 🔄 How It Works
 
@@ -160,19 +149,19 @@ python gui.py
 
 ## 🔐 Security Guidelines
 
-- Never upload your actual `.env` file.
-- Keep your Gemini API key private.
-- Do not expose database passwords.
-- Use `.env.example` to share configuration templates.
-- Ensure `.gitignore` excludes sensitive files.
+* Never upload your actual `.env` file.
+* Keep your Gemini API key private.
+* Do not expose database passwords.
+* Use `.env.example` to share configuration templates.
+* Ensure `.gitignore` excludes sensitive files.
 
 ## 🚀 Future Improvements
 
-- Improved AI response accuracy.
-- Expanded college information database.
-- Enhanced voice recognition.
-- Improved graphical user interface.
-- Student-specific query support.
+* Improved AI response accuracy.
+* Expanded college information database.
+* Enhanced voice recognition.
+* Improved graphical user interface.
+* Student-specific query support.
 
 ## 👨‍💻 Author
 
@@ -187,3 +176,5 @@ Computer Science & Engineering Student
 ⭐ If you find this project interesting, consider giving this repository a star!
 
 **Suggestions and contributions are welcome.**
+
+Paste karke **Commit changes** daba de aur bata! 🚀
